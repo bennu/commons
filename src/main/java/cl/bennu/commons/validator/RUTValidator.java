@@ -23,7 +23,7 @@ public class RUTValidator {
     private static boolean validate(String rut) {
         if (StringUtils.isBlank(rut)) return false;
 
-        String regex = "^[0-9]{7,8}[0-9Kk]$";
+        String regex = "^[0-9]{7,8}$";
         return Pattern.matches(regex, rut);
     }
 
