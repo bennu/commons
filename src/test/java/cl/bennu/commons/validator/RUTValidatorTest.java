@@ -19,6 +19,7 @@ class RUTValidatorTest {
 
     @Test
     void testValidateWithString() {
+        assertTrue(RUTValidator.validate("9589401", "1"));
         assertTrue(RUTValidator.validate("16431706", "4"));
         assertTrue(RUTValidator.validate("76092963", "8"));
 
